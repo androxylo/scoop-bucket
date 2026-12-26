@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Read-only FLAC library auditor detecting fake hi-res, lossy origin, MQA encoding, bitstreams, dynamic range, and audio quality defects (CLI + read-only MCP server).",
     "homepage": "https://github.com/androxylo/mqa_detector",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/androxylo/mqa_detector/releases/download/v0.1.4/mqa-detector-v0.1.4-win-x64.zip",
-            "hash": "98ce8ff287edb12330c91d2a28a2b3f9c49d55b876ab01265d7a4820d8eb8604"
+            "url": "https://github.com/androxylo/mqa_detector/releases/download/v0.1.5/mqa-detector-v0.1.5-win-x64.zip",
+            "hash": "d3d90c3b6120312f05d33a973d4285a487a86bf212c224e09461791a97f97664"
         }
     },
     "bin": "mqa-detector.exe",
