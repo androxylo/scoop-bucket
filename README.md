@@ -33,9 +33,9 @@ scoop uninstall audiophile-player roomfir mqa-detector
 
 | Package | Version | Description | License |
 | --- | --- | --- | --- |
-| [audiophile-player](https://github.com/androxylo/audiophile_player) | `0.7.1` | Bit-perfect Windows FLAC player with pure `f64` `8fS` upsampling, convolution room correction, Web UI (`127.0.0.1`), and UPnP renderer | GPL-3.0-or-later |
-| [roomfir](https://github.com/androxylo/roomfir) | `0.3.5` | Measurement-driven `352.8 / 384 kHz` room-correction FIR filter generator and passive loudspeaker crossover design suite (CLI + MCP) | GPL-3.0-or-later |
-| [mqa-detector](https://github.com/androxylo/mqa_detector) | `0.1.4` | Read-only FLAC library auditor detecting fake hi-res, lossy origin, MQA encoding, bitstreams, dynamic range, and audio defects (CLI + MCP) | GPL-3.0-or-later |
+| [audiophile-player](https://github.com/androxylo/audiophile_player) | `0.7.2` | Bit-perfect Windows FLAC player with pure `f64` `8fS` upsampling, convolution room correction, Web UI (`127.0.0.1`), and UPnP renderer | GPL-3.0-or-later |
+| [roomfir](https://github.com/androxylo/roomfir) | `0.3.6` | Measurement-driven `352.8 / 384 kHz` room-correction FIR filter generator and passive loudspeaker crossover design suite (CLI + MCP) | GPL-3.0-or-later |
+| [mqa-detector](https://github.com/androxylo/mqa_detector) | `0.1.5` | Read-only FLAC library auditor detecting fake hi-res, lossy origin, MQA encoding, bitstreams, dynamic range, and audio defects (CLI + MCP) | GPL-3.0-or-later |
 
 ## Notes
 
