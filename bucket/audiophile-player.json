@@ -41,6 +41,6 @@
     "notes": [
         "Quit the tray (or run 'audiophile-player stop') before 'scoop update' - Scoop refuses to update a running app.",
         "For phone UPnP apps, allow the player through Windows Firewall (Private networks only):",
-        "  Run 'audiophile-player doctor' for the exact netsh command ('setup --firewall=yes' arrives in v0.7.2+)."
+        "  audiophile-player setup --firewall=yes   # elevates once and resolves the real exe path"
     ]
 }

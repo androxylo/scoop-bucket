@@ -41,7 +41,7 @@ scoop uninstall audiophile-player roomfir mqa-detector
 
 - **Unsigned binaries:** Release executables are not Authenticode code-signed; verify downloads via `SHA256SUMS` (and `SHA256SUMS.minisig` for `audiophile-player`). On Windows 11 with **Smart App Control** set to **On**, unsigned executables are blocked with no bypass. See each project's `README.md` / `SECURITY.md` for details.
 - **`audiophile-player` updates:** Quit the tray (or run `audiophile-player stop`) before `scoop update`, because Scoop refuses to overwrite a running executable.
-- **`audiophile-player` UPnP firewall rule:** Scoop does not elevate to create Windows Firewall rules. Allow inbound traffic on **Private** networks only using the exact `netsh` command shown by `audiophile-player doctor` (`audiophile-player setup --firewall=yes` arrives in the next release after `v0.7.1`).
+- **`audiophile-player` UPnP firewall rule:** Scoop does not elevate to create Windows Firewall rules. Allow inbound traffic on **Private** networks only via `audiophile-player setup --firewall=yes` (or the exact `netsh` command shown by `audiophile-player doctor`).
 - **MCP clients:** When registering `audiophile-player`, `roomfir`, or `mqa-detector` in GUI MCP clients, pass the full path under `~\scoop\apps\<app>\current\<app>.exe` (GUI apps may not inherit your shell `PATH`).
 
 ## Automated updates
